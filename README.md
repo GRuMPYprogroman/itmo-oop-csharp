@@ -2,7 +2,7 @@
 
 `GRuMPYprogroman` is a multi-project .NET repository that brings together five independent OOP-focused projects developed during the ITMO Object-Oriented Programming course. Instead of a single demo app, this solution showcases several different problem domains: train route simulation, message delivery, a turn-based card battle engine, a file system shell, and a banking backend API.
 
-This repository is strong portfolio material because it shows more than syntax knowledge. It demonstrates architectural thinking, domain modeling, clean separation of responsibilities, testing discipline, and the ability to move from pure business logic to CLI and Web API applications backed by real infrastructure.
+This repository shows syntax knowledge, demonstrates architectural thinking, domain modeling, clean separation of responsibilities, testing discipline, and the ability to move from pure business logic to CLI and Web API applications backed by real infrastructure.
 
 ## Highlights
 
